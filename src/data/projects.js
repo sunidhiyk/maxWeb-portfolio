@@ -65,15 +65,27 @@ const projects = [
   },
   {
     index: '06',
-    title: 'FitTrack',
-    domain: 'INTERNAL PROJECT',
+    title: 'Nishit Baishya',
+    domain: 'NISHITBAISHYA.ME',
     blurb:
-      'A health dashboard that turns logged meals and workouts into a legible read on the day — macros, progress and streaks at a glance.',
-    scope: ['Product Design', 'Dashboard UI', 'Data Visualisation', 'Web Development'],
-    link: null,
-    image: '/assets/fit-tracker.png',
-    alt: 'The FitTrack health dashboard, charting logged meals, workouts, macros and streaks.',
-    year: '2023',
+      'A personal portfolio set on a floating 3D island, where five robot agents present the work chapter by chapter as you scroll.',
+    scope: ['Creative Development', '3D / WebGL', 'Motion Design', 'Web Development'],
+    link: 'https://www.nishitbaishya.me',
+    image: '/assets/nishit-portfolio.jpg',
+    alt: 'The nishitbaishya.me cover, five robot agents on a deep indigo sky under the line "software with manners".',
+    year: '2026',
+  },
+  {
+    index: '07',
+    title: 'Shiksha Box',
+    domain: 'SHIKSHABOX.COM',
+    blurb:
+      'An online store for a Bengaluru bookseller, bringing school books, stationery and gifts into one place, with books findable by class, board and language.',
+    scope: ['E-commerce', 'Shopify Theme', 'Web Design', 'Web Development'],
+    link: 'https://shikshabox.com',
+    image: '/assets/shikshabox.jpg',
+    alt: 'The Shiksha Box storefront homepage, an online bookstore for school books, stationery and gifts.',
+    year: '2026',
   },
 ];
 

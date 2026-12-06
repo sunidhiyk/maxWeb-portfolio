@@ -14,7 +14,7 @@ const TOTAL = String(projects.length).padStart(2, '0');
 
 // Marquee band copy. The phrase is repeated so the track is wide enough for
 // Marquee's duplicate-and-wrap loop to have no visible seam.
-const BAND_PHRASE = 'SELECTED WORK ✳ 2023—2026 ✳ MAXWEB ✳';
+const BAND_PHRASE = 'SELECTED WORK ✳ 2024—2026 ✳ MAXWEB ✳';
 const BAND_REPEATS = [0, 1, 2, 3];
 
 /**
