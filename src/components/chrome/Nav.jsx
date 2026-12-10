@@ -3,6 +3,7 @@ import { gsap, ScrollTrigger, prefersReducedMotion } from '../../lib/gsap';
 import { stopScroll, startScroll } from '../../lib/useSmoothScroll';
 import { useIsMobile } from '../../lib/useIsMobile';
 import Magnetic from '../motion/Magnetic';
+import { MaxWebMark } from './MaxWebMark';
 
 const LINKS = [
   { href: '#work', label: 'Work' },
@@ -157,7 +158,7 @@ export default function Nav({ ready = false }) {
     <header className={headerClass} ref={headerRef}>
       <div className="nav-bar" ref={barRef}>
         <a className="nav-mark" href="#top" aria-label="maxWeb — back to top">
-          mW
+          <MaxWebMark className="nav-mark-svg" />
         </a>
 
         {!isMobile && (

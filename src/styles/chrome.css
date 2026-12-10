@@ -150,11 +150,16 @@
 }
 
 .nav-mark {
-  font-size: 1.25rem;
-  font-weight: 700;
-  letter-spacing: -0.04em;
+  display: inline-flex;
   line-height: 1;
   color: var(--ink);
+  --mark-top: var(--c-pink);
+}
+
+.nav-mark-svg {
+  display: block;
+  height: 1.75rem;
+  width: auto;
 }
 
 .nav-links {
@@ -245,6 +250,8 @@
 
 .nav.is-menu-open .nav-mark {
   color: var(--ink-on-invert);
+  /* the overlay is pink, so the M drops to one colour with the W */
+  --mark-top: currentColor;
 }
 
 .nav.is-menu-open .nav-burger-bar {
