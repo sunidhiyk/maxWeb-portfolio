@@ -209,8 +209,8 @@ export default function Nav({ ready = false }) {
 
             <div className="nav-ov-foot">
               <span className="nav-ov-meta u-micro u-micro--invert">Get in touch</span>
-              <a className="nav-ov-meta nav-ov-mail" href="mailto:maxweb596@gmail.com">
-                maxweb596@gmail.com
+              <a className="nav-ov-meta nav-ov-mail" href="mailto:hello@max-web.studio">
+                hello@max-web.studio
               </a>
             </div>
           </nav>

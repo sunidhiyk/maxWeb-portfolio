@@ -5,7 +5,7 @@ import Reveal from '../motion/Reveal';
 import Magnetic from '../motion/Magnetic';
 
 const ENDPOINT = 'https://formspree.io/f/xeeoyvyl';
-const EMAIL = 'maxweb596@gmail.com';
+const EMAIL = 'hello@max-web.studio';
 
 // Deliberately loose: catches typos and pasted junk without rejecting valid addresses.
 const EMAIL_SHAPE = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/;
