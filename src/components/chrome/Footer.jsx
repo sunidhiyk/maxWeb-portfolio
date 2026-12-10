@@ -2,7 +2,7 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { gsap, ScrollTrigger, prefersReducedMotion } from '../../lib/gsap';
 import Reveal from '../motion/Reveal';
 
-const EMAIL = 'maxweb596@gmail.com';
+const EMAIL = 'hello@max-web.studio';
 
 const SOCIAL = [
   { label: 'GitHub', href: 'https://github.com/maxweb596' },
