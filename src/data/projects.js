@@ -87,6 +87,18 @@ const projects = [
     alt: 'The Shiksha Box storefront homepage, an online bookstore for school books, stationery and gifts.',
     year: '2026',
   },
+  {
+    index: '08',
+    title: 'Sunidhi Stereo',
+    domain: 'SUNIDHIYK.ME',
+    blurb:
+      'Sunidhi Chetri’s portfolio is a 3D record shop where visitors browse the bins and pick a sleeve to open a case study.',
+    scope: ['Creative Development', '3D / WebGL', 'Interaction Design', 'Sound Design'],
+    link: 'https://sunidhiyk.me/',
+    image: '/assets/sunidhi-stereo.jpg',
+    alt: 'The neon-lit Sunidhi Stereo record shop with a vinyl record on the roof and colourful street signs.',
+    year: '2026',
+  },
 ];
 
 export default projects;
