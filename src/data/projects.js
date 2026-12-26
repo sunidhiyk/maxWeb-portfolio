@@ -99,6 +99,18 @@ const projects = [
     alt: 'The neon-lit Sunidhi Stereo record shop with a vinyl record on the roof and colourful street signs.',
     year: '2026',
   },
+  {
+    index: '09',
+    title: 'RAVYQ',
+    domain: 'RAVYQ.IN',
+    blurb:
+      'The site for a startup our founder co-founded, which turns CAD floor plans into editable 3D models. Scroll down and a drawing grows into a finished house.',
+    scope: ['Web Design', 'Web Development', '3D Storytelling', 'Product Design'],
+    link: 'https://www.ravyq.in/',
+    image: '/assets/ravyq.jpg',
+    alt: 'The RAVYQ homepage, a tall tiled-roof house with a glass front under the headline “You design. RAVYQ models.”',
+    year: '2026',
+  },
 ];
 
 export default projects;
